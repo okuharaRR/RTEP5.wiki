@@ -24,3 +24,10 @@ Parts:
 - relay board (or designed) [LINK](https://uk.rs-online.com/web/p/power-management-development-kits/8430834?cm_mmc=UK-PLA-DS3A-_-google-_-CSS_UK_EN_Semiconductors-_-Semiconductor_Development_Kits%7CPower_Management_Development_Kits-_-PRODUCT_GROUP&matchtype=&aud-821594433763:pla-539116827597&gclid=Cj0KCQiApt_xBRDxARIsAAMUMu-NC11PsjnqM-y1ukTZqdbpUZEXKAwbRnYsnQcyVijL-inlieeY53QaAnjsEALw_wcB&gclsrc=aw.ds)
 
 - [EXAMPLE RELAY](https://cdn-shop.adafruit.com/product-files/268/268_instructionsheet.pdf)
+
+
+Parts list:
+- [MOC3061](https://uk.rs-online.com/web/p/optocoupler-ics/6711440/) 2.9
+- [BTA26](https://uk.rs-online.com/web/p/triacs/7140515/) 3.04
+- [390Ohm 1W](https://uk.rs-online.com/web/p/through-hole-fixed-resistors/2141074/) 0.67
+- [4K/W heatsink](https://uk.rs-online.com/web/p/heatsinks/1898151/) 3.03
