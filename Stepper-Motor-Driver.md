@@ -1,0 +1,2 @@
+- [DRV8825](https://uk.rs-online.com/web/p/motor-driver-ics/7422873/)
+- [DATASHEET](http://www.ti.com/lit/ds/symlink/drv8825.pdf)
