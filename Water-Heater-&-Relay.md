@@ -30,5 +30,6 @@ Parts list:
 - [MOC3061](https://uk.rs-online.com/web/p/optocoupler-ics/6711440/) 2.9
 - [BTA26](https://uk.rs-online.com/web/p/triacs/7140515/) 3.04
 - [390Ohm 1W](https://uk.rs-online.com/web/p/through-hole-fixed-resistors/2141074/) 0.67
+- [39Ohm 1W](https://uk.rs-online.com/web/p/through-hole-fixed-resistors/2140958/) 0.21
 - [4K/W heatsink](https://uk.rs-online.com/web/p/heatsinks/1898151/) 3.03
 - [Safety Capacitors .01uF 480Vac 20%](https://www.mouser.co.uk/ProductDetail/Vishay-BC-Components/F339X131048MFP2B0?qs=sGAEpiMZZMu3dWSqd4Tl0K2rME7JlfWy4bkTU3%252BTQhHIrb2wCVzlzA%3D%3D) 0.286
