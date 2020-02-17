@@ -1,0 +1,1 @@
+- [Installation](https://forum.qt.io/topic/105817/qt-creator-on-raspberry-pi4-4gb-ram/4)
