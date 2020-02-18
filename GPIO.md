@@ -3,3 +3,22 @@
 - [Turn on LED](https://l.messenger.com/l.phpu=https%3A%2F%2Fqiita.com%2Ftakanemu%2Fitems%2Fd3b9e3266c5041230b81&h=AT3YgtVzy_uaxKfw4oJJQ713obh4JMIo6F9qA105ZgJQhF4ASlV7CfIoCovFeMnMS9X8IxDwQv6ixS_dBwKLBFVWoBsz4sETFvxoWv2y_4gDmk_YY6prcktWXaXgcYKOBrHs)
 - [Pin Number and locations](https://www.raspberrypi.org/documentation/usage/gpio/README.md)
 - [Pin Allocations in WiringPi](http://wiringpi.com/pins/)
+
+**WiringPi commands**
+
+show manual: 
+- man gpio 
+
+Turn on and off LED:
+- gpio -g mode 17 output 
+- gpio -g write 17 1
+- gpio -g write 17 0
+
+Compile:
+- make blink8
+
+Execute:
+- sudo ./blink8
+
+Show PIN numbers:
+- gpio readall
