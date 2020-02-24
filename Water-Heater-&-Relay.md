@@ -20,7 +20,7 @@ Disadvantages:
 - more difficult to estimate amount of water dispensed
 
 Parts:
-- any kettle - [AMAZON LINK](https://www.amazon.co.uk/Daewoo-SDA1650-Protection-1850-2200W-Power-White/dp/B07RSRWH6X/ref=sr_1_35)
+- any kettle - [AMAZON LINK](https://www.amazon.co.uk/Daewoo-SDA1683GE-Protection-1850-2200W-Power-Cream/dp/B07RQLKHCR/ref=sr_1_35?keywords=kettle&qid=1582554057&refinements=p_72%3A419153031&rnid=419152031&sr=8-35&th=1)
 - relay board (or designed) [LINK](https://uk.rs-online.com/web/p/power-management-development-kits/8430834?cm_mmc=UK-PLA-DS3A-_-google-_-CSS_UK_EN_Semiconductors-_-Semiconductor_Development_Kits%7CPower_Management_Development_Kits-_-PRODUCT_GROUP&matchtype=&aud-821594433763:pla-539116827597&gclid=Cj0KCQiApt_xBRDxARIsAAMUMu-NC11PsjnqM-y1ukTZqdbpUZEXKAwbRnYsnQcyVijL-inlieeY53QaAnjsEALw_wcB&gclsrc=aw.ds)
 
 - [EXAMPLE RELAY](https://cdn-shop.adafruit.com/product-files/268/268_instructionsheet.pdf)
