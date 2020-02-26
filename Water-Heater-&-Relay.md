@@ -33,3 +33,7 @@ Parts list:
 - [39Ohm 1W](https://uk.rs-online.com/web/p/through-hole-fixed-resistors/2140958/) 0.21
 - [4K/W heatsink](https://uk.rs-online.com/web/p/heatsinks/1898151/) 3.03
 - [Safety Capacitors .01uF 480Vac 20%](https://www.mouser.co.uk/ProductDetail/Vishay-BC-Components/F339X131048MFP2B0?qs=sGAEpiMZZMu3dWSqd4Tl0K2rME7JlfWy4bkTU3%252BTQhHIrb2wCVzlzA%3D%3D) 0.286
+
+Misc:
+- [connectors](https://uk.rs-online.com/web/p/hose-connectors/5067200/)
+- [tubing](https://www.amazon.co.uk/10mm-13mm-Clear-Unreinforced-Tubing/dp/B00ABXC9YQ/ref=sr_1_57?keywords=3%2F8+tube&qid=1582731803&s=diy&sr=1-57)
