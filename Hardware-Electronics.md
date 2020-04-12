@@ -4,4 +4,6 @@ The choice of sub-modules and electronic components is determined by the product
 
 In order to facilitate testing and software integration, each sub-module has been designed separately and is discussed in detail in the following section.
 # Sub-modules
+## Water Heating
+A commercially available kettle has been chosen 
 
