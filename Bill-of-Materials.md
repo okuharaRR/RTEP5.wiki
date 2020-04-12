@@ -34,4 +34,29 @@ As this project is done within the University of Glasgow, some components were p
 | 330Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
 | 360Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
 | 120Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
-| Molex Conn. 01x02 | 0.032 | 1 | 0.032 |
+| 270Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 2 | 0.06 | |
+| 270Ohm SMD 0805 Resistor| | 1 | |
+| 10K SMD 0805 Resistor | | 2 | |
+| 10K SMD 0805 Resistor | | 5 | |
+| 1Meg SMD 0805 Resistor | | 1 | | 
+| 1K SMED 0805 Resistor | | 2 | |
+| Molex Conn. 01x02 Housing| 0.01 | 4 | 0.04 | [Link](https://www.rapidonline.com/jyk-h2500-02-2-pole-crimp-housing-22-0905)
+| Molex Conn. 01x02 Header| 0.022 | 4 | 0.088 | [Link](https://www.rapidonline.com/jyk-p2500-02-2-pole-straight-header-22-0950)
+| Molex Conn. 01x03 Housing | 3 | 0.014| 0.042 | [Link](https://www.rapidonline.com/jyk-h2500-03-3-pole-crimp-housing-22-0910)
+| Molex Conn. 01x03 Header| 3 | 0.032| 0.096 |[Link](https://www.rapidonline.com/jyk-p2500-03-3-pole-straight-header-22-0955)
+| Molex Conn. 01x04 Housing| 2 | 0.019 | 0.038 |[Link](https://www.rapidonline.com/jyk-h2500-04-4-pole-crimp-housing-22-0915)
+| Molex Conn. 01x04 Header| 2 | 0.042 | 0.084 | [Link](https://www.rapidonline.com/jyk-p2500-04-4-pole-straight-header-22-0960)
+| Molex Conn. 01x08 Housing| 1 | 0.035 | 0.035 | [Link](https://www.rapidonline.com/jyk-h2500-08-8-pole-crimp-housing-22-0930)
+| Molex Conn. 01x08 Header| 1 | 0.085 | 0.085 | [Link](https://www.rapidonline.com/jyk-p2500-08-8-pole-straight-header-22-0975)
+| Barrel Jack Conn. | | 2
+| Pin Header 02x20 |
+| LED small || 3
+| Shottky Diode | | 2
+| N-MOSFET | | 1
+| 0.01uF Capacitor | | 1
+| 0.1uF Capacitor || 3
+| 0.47uF Capacitor || 1
+| 100uF Capacitor || 1
+|SPDT Switch|| 
+
+
