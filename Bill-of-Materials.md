@@ -48,15 +48,14 @@ As this project is done within the University of Glasgow, some components were p
 | Molex Conn. 01x04 Header| 2 | 0.042 | 0.084 | [Link](https://www.rapidonline.com/jyk-p2500-04-4-pole-straight-header-22-0960)
 | Molex Conn. 01x08 Housing| 1 | 0.035 | 0.035 | [Link](https://www.rapidonline.com/jyk-h2500-08-8-pole-crimp-housing-22-0930)
 | Molex Conn. 01x08 Header| 1 | 0.085 | 0.085 | [Link](https://www.rapidonline.com/jyk-p2500-08-8-pole-straight-header-22-0975)
-| Barrel Jack Conn. | | 2
-| Pin Header 02x20 |
-| LED small || 3
-| Shottky Diode | | 2
-| N-MOSFET | | 1
-| 0.01uF Capacitor | | 1
-| 0.1uF Capacitor || 3
-| 0.47uF Capacitor || 1
-| 100uF Capacitor || 1
-|SPDT Switch|| 
-
-
+| Barrel Jack Conn. | 0.13 | 2 | 0.26 | [Link](https://www.rapidonline.com/truconnect-1-3mm-dc-pcb-power-socket-20-0995)
+| Pin Header 02x20 | | 1 | |
+| LED 3mm| 0.11 | 3 | 0.33 | [Link](https://uk.farnell.com/led-technology/l02r3000f1/led-3mm-green-3-7mcd-567nm/dp/1208845?rpsku=rel3%3A178304&st=178-304)
+| 1N4148 Shottky Diode | 0.005 | 2 | 0.01 | [Link](https://www.rapidonline.com/fairchild-semiconductor-1n4148tr-75v-200ma-signal-diode-taped-47-3309)
+| N-MOSFET | 0.67 | 1 | 0.67 | [Link](https://uk.rs-online.com/web/p/mosfets/5411203/)
+| 0.01uF SMD 0603 Capacitor | | 1 | |
+| 0.1uF SMD 0805 Capacitor | | 3 | |
+| 0.47uF SMD 1206 Capacitor | | 1 | |
+| 100uF SMD Elec. Capacitor | | 1 | |
+| SPDT Switch | | 1 | |  
+| Estimated Total: | | | 30.32 |
