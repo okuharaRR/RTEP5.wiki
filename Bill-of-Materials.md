@@ -1,4 +1,4 @@
-The following page shows the Bill of Materials for the project. All prices are accurate at the time of order.
+The following page shows the Bill of Materials for the project. All prices are accurate at the time of order. Please note this excludes the cost of PCB manufacturing and enclosure materials.
 
 # Externally-purchased materials
 
@@ -18,7 +18,8 @@ The following page shows the Bill of Materials for the project. All prices are a
 | BTA26-600BRG 25A  600V  TRIAC | 3.04* | 1 | 3.04* | [Link](https://uk.rs-online.com/web/p/triacs/7140515/?relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D626572266C753D656E266D6D3D6D61746368616C6C26706D3D5E2828282872737C5253295B205D3F293F285C647B337D5B5C2D5C735D3F5C647B332C347D5B705061415D3F29297C283235285C647B387D7C5C647B317D5C2D5C647B377D2929292426706F3D3126736E3D592673723D2673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3731342D30353135267374613D3731343035313526&searchHistory=%7B%22enabled%22%3Atrue%7D) |
 | 390Ohm 1W Metal Oxide Resistor ±5% | 0.067* | 10 | 0.67* | [Link](https://uk.rs-online.com/web/p/through-hole-fixed-resistors/2141074/?relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D626572266C753D656E266D6D3D6D61746368616C6C26706D3D5E2828282872737C5253295B205D3F293F285C647B337D5B5C2D5C735D3F5C647B332C347D5B705061415D3F29297C283235285C647B387D7C5C647B317D5C2D5C647B377D2929292426706F3D3126736E3D592673723D2673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3231342D31303734267374613D3231343130373426&searchHistory=%7B%22enabled%22%3Atrue%7D) |
 | Heatsink  4K/W  50.8 x 42 x 25mm  Clip | 3.03* | 1 | 3.03* | [Link](https://uk.rs-online.com/web/p/heatsinks/1898151/?relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D626572266C753D656E266D6D3D6D61746368616C6C26706D3D5E2828282872737C5253295B205D3F293F285C647B337D5B5C2D5C735D3F5C647B332C347D5B705061415D3F29297C283235285C647B387D7C5C647B317D5C2D5C647B377D2929292426706F3D3126736E3D592673723D2673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3138392D38313531267374613D3138393831353126&searchHistory=%7B%22enabled%22%3Atrue%7D) |
-| Total: | | | 52.66 |
+|DS18B20 Digital Temp. Sensor | 5.34 | 1 | 5.34 | [Link](https://www.mouser.co.uk/ProductDetail/DFRobot/DFR0198?qs=%2Fha2pyFaduhMVFNifq5jKPWSCwyLqLjrimbA%252BvUF7QqbW%2FzZaH54tg%3D%3D)
+| Total: | | | 58.09 |
 
 ### Notes:
 - Some components (e.g. resistors) have minimum order quantities and therefore more than are actually used in the project have been ordered.
@@ -26,3 +27,11 @@ The following page shows the Bill of Materials for the project. All prices are a
 
 # Materials provided by UoG
 As this project is done within the University of Glasgow, some components were provided by the university, or are second-hand parts from other projects. These are shown in the table below.
+
+| Component|  Unit<br>Price (£)| Units | Total<br>Cost (£)| Link |
+| ------------- |-----:|:--:|--:|:--:|
+| Raspberry Pi 3 Model B SBC |  28.39 | 1 | 28.39 | [Link](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1828032/) |
+| 330Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
+| 360Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
+| 120Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
+| Molex Conn. 01x02 | 0.032 | 1 | 0.032 |
