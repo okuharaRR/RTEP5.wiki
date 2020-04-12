@@ -59,3 +59,6 @@ As this project is done within the University of Glasgow, some components were p
 | 100uF SMD Elec. Capacitor | | 1 | |
 | SPDT Switch | | 1 | |  
 | Estimated Total: | | | 30.32 |
+
+### Notes:
+- The cost of some components could not be found, however it will not make a significant difference to the total.
