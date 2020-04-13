@@ -14,7 +14,13 @@ _Note: Due to the disruptions caused by Covid-19, the sub-module could not be te
 
 ## Temperature Sensor
 
-Each tea variety requires a different water temperature for infusion. To implement the temperature control, the DS18B20 sensor has been chosen. It is a digital sensor in a waterproof package and hence requires no interfacing circuitry to connect to the PI.
+Each tea variety requires a different water temperature for infusion. To implement the temperature control, the DS18B20 sensor has been chosen. It is a digital sensor in a waterproof package and hence requires no further interfacing circuitry to connect to the PI.
 
 More on the software to interface the sensor is given in the _Software_ section.
+
+![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/DS18B20.jpg "DS18B20 Temp. Sensor")
+
+## Dispensing
+
+The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter.
 
