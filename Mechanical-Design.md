@@ -1,4 +1,4 @@
-An overview of the mechanical design is given below. Detailed mechanical drawings can be found in the /Hardware/Mech folder. The prototype will be constructed using MDF material available in the UoG mechanical workshop, however alternative materials can also be used. 
+An overview of the mechanical design is given below. Detailed mechanical drawings and SOLIDWORKS models can be found in the /Hardware/Mech folder. The prototype will be constructed using MDF material available in the UoG mechanical workshop, however alternative materials can also be used. 
 
 _Please note that drawings are for a material with thickness of 12mm, so a material of similar thickness should be used._
 
@@ -12,6 +12,9 @@ All electronics sub-modules are mounted on the back-side of the vertical wall an
 
 The dispenser design uses 3mm laser-cut perspex material, although similar alternatives can be used.
 
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Mech/IMG_1507.JPG" width="500" />
+</p>
 
 
 
