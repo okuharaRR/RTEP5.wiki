@@ -44,3 +44,9 @@ The tea dispensing mechanism is achieved via a stepper motor which rotates a slo
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" />
 </p>
+
+## RPI Hat
+
+Finally, all sub-modules connect to the Raspberry PI via a separate PCB.
+
+
