@@ -8,7 +8,9 @@ In order to facilitate testing and software integration, each sub-module has bee
 ## Water Heating
 A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient insulation between the mains side and low-voltage PI side. Tracks with sufficient current handling capabilities and appropriate heat-sinking of crucial components guarantees reliable operation. Finally, the whole sub-module is mounted in an earthed metal enclosure and thus meets all safety requirements for a commercial product.
 
-![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1481.JPG "Mains Relay")
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1481.JPG" width="500" />
+</p>
 
 _Note: Due to the disruptions caused by Covid-19, the sub-module could not be tested running from mains power. However, appropriate low-voltage functional testing has been carried out with simulated outputs from the PI. The operation of the module has been verified and it is ready for integration._
 
@@ -18,18 +20,23 @@ Each tea variety requires a different water temperature for infusion. To impleme
 
 More on the software to interface the sensor is given in the _Software_ section.
 
-![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/DS18B20.jpg "DS18B20 Temp. Sensor")
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/DS18B20.jpg" width="500" />
+</p>
 
 ## Dispensing
 
 The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter.
 
-![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1484.JPG "Solenoid Valve Driver")
+
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1484.JPG" width="500" />
+</p>
 
 ## Stepper Motor Driver
 
 The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. The stepper motor driver chosen is the DRV8825. It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a direction signal and step signal, which simplified the testing and software development.
 
-![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG "Stepper Motor Board")
-
-
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" />
+</p>
