@@ -14,6 +14,7 @@ _Note: Due to the disruptions caused by Covid-19, the sub-module could not be te
 
 ## Temperature Sensor
 
-Each tea variety requires a different water temperature for infusion. To implement the temperature control, the DS18B20 sensor has been chosen. It is a digital sensor in a waterproof package and hence has no external requirements for interface to the PI. 
+Each tea variety requires a different water temperature for infusion. To implement the temperature control, the DS18B20 sensor has been chosen. It is a digital sensor in a waterproof package and hence requires no interfacing circuitry to connect to the PI.
 
-More on the 
+More on the software to interface the sensor is given in the _Software_ section.
+
