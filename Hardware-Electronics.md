@@ -2,6 +2,10 @@
 The choice of sub-modules and electronic components is determined by the product specification. As set out in the initial pitch, the system must heat up water to a desired temperature, dispense a precise amount of tea leaves and heated water, infuse the leaves and finally, dispense the tea. A diagram of the final product is shown below.
 
 
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Diagram.png" width="500" />
+</p>
+
 In order to facilitate testing and software integration, each sub-module has been designed separately and is discussed in detail in the following section. The schematics and PCB layouts can be found under /Hardware in the _Code_ section.
 # Sub-modules
 
