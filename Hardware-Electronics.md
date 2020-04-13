@@ -24,3 +24,9 @@ More on the software to interface the sensor is given in the _Software_ section.
 
 The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter.
 
+![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1484.JPG "Solenoid Valve Driver")
+
+## Stepper Motor Driver
+
+The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. The stepper motor driver chosen is the DRV8825. It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a direction signal and step signal, which simplified the testing and software development.
+
