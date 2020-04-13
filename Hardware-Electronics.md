@@ -13,3 +13,7 @@ A commercially available kettle has been chosen to heat up the water. This has b
 _Note: Due to the disruptions caused by Covid-19, the sub-module could not be tested running from mains power. However, appropriate low-voltage functional testing has been carried out with simulated outputs from the PI. The operation of the module has been verified and it is ready for integration._
 
 ## Temperature Sensor
+
+Each tea variety requires a different water temperature for infusion. To implement the temperature control, the DS18B20 sensor has been chosen. It is a digital sensor in a waterproof package and hence has no external requirements for interface to the PI. 
+
+More on the 
