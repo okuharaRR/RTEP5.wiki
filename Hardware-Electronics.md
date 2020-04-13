@@ -10,7 +10,7 @@ In order to facilitate testing and software integration, each sub-module has bee
 # Sub-modules
 
 ## Water Heating
-A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient insulation between the mains side and low-voltage PI side. Tracks with sufficient current handling capabilities and appropriate heat-sinking of crucial components guarantees reliable operation. Finally, the whole sub-module is mounted in an earthed metal enclosure and thus meets all safety requirements for a commercial product.
+A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient insulation between the mains side and low-voltage PI side and acts as a digital switch turning on the kettle when a logic high is given to the control input. Tracks with sufficient current handling capabilities and appropriate heat-sinking of crucial components guarantees reliable operation. Finally, the whole sub-module is mounted in an earthed metal enclosure and thus meets all safety requirements for a commercial product.
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1481.JPG" width="500" />
@@ -30,7 +30,7 @@ More on the software to interface the sensor is given in the _Software_ section.
 
 ## Dispensing
 
-The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter.
+The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter. Each solenoid valve requires only a digital high or low control signal from the PI.
 
 
 <p align="center">
@@ -39,14 +39,18 @@ The correct amount of water or tea is dispensed via solenoid valves controlled f
 
 ## Stepper Motor Driver
 
-The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. The stepper motor driver chosen is the DRV8825. It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a direction signal and step signal, which simplified the testing and software development.
+The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container, which is presented in more detail in the _Mechanical Design_ section. The stepper motor driver chosen is the DRV8825. It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a digital direction signal and step signal, which simplified the testing and software development.
 
 <p align="center">
-<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" />
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" /><img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1494.JPG" width="500" />
 </p>
+
+
 
 ## RPI Hat
 
 Finally, all sub-modules connect to the Raspberry PI via a separate PCB.
 
-
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/PiHat.jpg" width="1000" />
+</p>
