@@ -30,3 +30,6 @@ The correct amount of water or tea is dispensed via solenoid valves controlled f
 
 The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. The stepper motor driver chosen is the DRV8825. It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a direction signal and step signal, which simplified the testing and software development.
 
+![alt text](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG "Stepper Motor Board")
+
+
