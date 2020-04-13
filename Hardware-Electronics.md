@@ -2,11 +2,12 @@
 The choice of sub-modules and electronic components is determined by the product specification. As set out in the initial pitch, the system must heat up water to a desired temperature, dispense a precise amount of tea leaves and heated water, infuse the leaves and finally, dispense the tea. A diagram of the final product is shown below.
 
 
-In order to facilitate testing and software integration, each sub-module has been designed separately and is discussed in detail in the following section.
+In order to facilitate testing and software integration, each sub-module has been designed separately and is discussed in detail in the following section. The schematics and PCB layouts can be found under /Hardware in the _Code_ section.
 # Sub-modules
 
 ## Water Heating
 A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient insulation between the mains side and low-voltage PI side. Tracks with sufficient current handling capabilities and appropriate heat-sinking of crucial components guarantees reliable operation. Finally, the whole sub-module is mounted in an earthed metal enclosure and thus meets all safety requirements for a commercial product.
+
 
 _Note: Due to the disruptions caused by Covid-19, the sub-module could not be tested running from mains power. However, appropriate low-voltage functional testing has been carried out with simulated outputs from the PI. The operation of the module has been verified and it is ready for integration._
 
