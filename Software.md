@@ -24,7 +24,7 @@ Qt
 ## Libraries
 - C++ thread library by Bernd Porr, [CppThread](https://github.com/berndporr/cppThread)
 - C++ Linux timer library by Bernd Porr, [CppTimer](https://github.com/berndporr/cppTimer)
-- C source code for the temperature sensor, [DS18B20]()
+- C source code for the 1-wire temperature sensor, [DS18B20](http://bradsrpi.blogspot.com/2013/12/c-program-to-read-temperature-from-1.html)
 
 ## More Information
 Doxygen Link
