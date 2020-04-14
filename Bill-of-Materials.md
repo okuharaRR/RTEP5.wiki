@@ -31,6 +31,7 @@ As this project is done within the University of Glasgow, some components were p
 | Component|  Unit<br>Price (£)| Units | Total<br>Cost (£)| Link |
 | ------------- |-----:|:--:|--:|:--:|
 | Raspberry Pi 3 Model B SBC |  28.39 | 1 | 28.39 | [Link](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1828032/) |
+| Stepper Motor | 26.24 | 1 | 26.24 | [Link](https://uk.rs-online.com/web/p/stepper-motors/5350489/) |
 | 330Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
 | 360Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
 | 120Ohm 0.6 Watt +/- 1% Resistor | 0.03 | 1 | 0.03 | |
@@ -58,7 +59,7 @@ As this project is done within the University of Glasgow, some components were p
 | 0.47uF SMD 1206 Capacitor | | 1 | |
 | 100uF SMD Elec. Capacitor | | 1 | |
 | SPDT Switch | | 1 | |  
-| Estimated Total: | | | 30.32 |
+| Estimated Total: | | | 56.56 |
 
 ### Notes:
 - The cost of some components could not be found, however it will not make a significant difference to the total.
