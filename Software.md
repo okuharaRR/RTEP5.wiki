@@ -1,12 +1,15 @@
 ## Structure
-1. Turn on the heater (Relay)
+The software consists of mainly 5 steps.
+1. Turn on/off the heater (Relay)
 2. Dispense tea leaves (Stepper Motor)
 3. Measure water temperature (Temperature Sensor)
 4. Dispense hot water (Valve 1)
 5. Dispense tea (Valve 2)
 
+```Motor``` and ```Sensor``` correspond to 'stepper motor' and 'temperature sensor' operations respectively. ```Switch``` contains 3 operations including 'relay', 'valve 1', and 'valve 2'.
+
 ## Stepper Motor
-Threading
+The stepper motor chosen was operated with 3 input pins using the WiringPi library.
 
 ## Temperature Sensor
 
