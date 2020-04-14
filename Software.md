@@ -6,10 +6,10 @@ The software consists of mainly 5 steps.
 4. Dispense hot water (Valve 1)
 5. Dispense tea (Valve 2)
 
-```Motor``` and ```Sensor``` correspond to 'stepper motor' and 'temperature sensor' operations respectively. ```Switch``` contains 3 operations including 'relay', 'valve 1', and 'valve 2'.
+```Motor``` and ```Sensor``` correspond to 'stepper motor' and 'temperature sensor' operations respectively. ```Switch``` contains 3 operations including 'relay', 'valve 1' and 'valve 2'.
 
 ## Stepper Motor
-The stepper motor chosen was operated with 3 input pins using the WiringPi library.
+The [stepper motor](https://github.com/okuharaRR/RTEP5/wiki/Hardware-Electronics#stepper-motor-driver) chosen was operated with 3 input pins using the WiringPi library. One low to high transition gives 1.8 degrees rotation. Direction, angle and speed are passed on to ```Motor``` class, and number of steps and frequency were specified.
 
 ## Temperature Sensor
 
