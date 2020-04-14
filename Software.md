@@ -1,3 +1,9 @@
+## User Stories
+
+<p align="center">
+<img src="https://github.com/okuharaRR/RTEP5/blob/master/Diagrams/UserStories.svg" width="600" />
+</p>
+
 ## Structure
 The software consists of mainly 5 steps.
 1. Turn on/off the heater (Relay)
