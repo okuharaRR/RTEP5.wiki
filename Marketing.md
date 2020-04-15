@@ -24,7 +24,7 @@ Three communication channels have been set up as part of the initial marketing s
 - Similarly, **Twitter** was used to share content as the project progressed. The posts were retweeted mostly by other project groups, but some managed to gain more exposure as well.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/60177356/79368450-51342980-7f47-11ea-913a-15ae86acd516.jpg" width="400" />
+<img src="https://user-images.githubusercontent.com/60177356/79368450-51342980-7f47-11ea-913a-15ae86acd516.jpg" width="600" />
 </p>
 
 - Finally, a [web page](https://rtesps.wixsite.com/mytea) was created which provides a good introduction to the project and the team to interested parties and gives links to all other social platforms.
