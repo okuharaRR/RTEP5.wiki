@@ -45,4 +45,4 @@ Unit tests were designed based on ```SourceCode``` to make sure if the each soft
 - C GPIO access library for Raspberry Pi, [WiringPi](http://wiringpi.com)
 
 ## More Information
-For further reading and detailed documentation on the classes, their functions and their members please click [here]().
+For further reading and detailed documentation on the classes, their functions and their members please click [here](https://okuhararr.github.io/RTEP5/).
