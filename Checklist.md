@@ -38,7 +38,7 @@ Due to the lack of latency, it was deemed that no refresh rate is needed.
 
 **14. Structure of the software in classes, associated unit tests to turn it into reliable software**
 
-This is described in the 'doxygen page'
+This is described in the [Software Wiki page](https://okuhararr.github.io/RTEP5/).
 
 **15. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
