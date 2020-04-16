@@ -6,6 +6,8 @@
 
 **4. What is the sampling rate?**
 
+Only the temperature sensor does sampling with 0.2 Hz (every 2 seconds)
+
 **5. Buffering of data: how many samples?**
 
 **6. How does the buffering impact on the realtime performance and how much latency is introduced?**
