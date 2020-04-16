@@ -11,9 +11,9 @@ In order to facilitate testing and software integration, each sub-module has bee
 # Sub-modules
 
 ## Water Heating
-A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient insulation between the mains side and low-voltage PI side and acts as a digital switch turning on the kettle when a logic high is given to the control input. Tracks with sufficient current handling capabilities and appropriate heat-sinking of crucial components guarantees reliable operation. [Schematics](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Mains%20Relay/Mains%20Relay-Schem.pdf) and PCB layouts can be found [here](https://github.com/okuharaRR/RTEP5/tree/master/Hardware/Mains%20Relay).
+A commercially available kettle has been chosen to heat up the water. This has been done in order to bring the cost of this sub-system down, but also because of potential health and safety risks. A mains relay has been designed to turn the kettle on and off from the PI. The design offers sufficient electrical insulation between the mains side and low-voltage PI side and acts as a digital switch turning on the kettle when a logic high is given to the control input. Components and tracks with current handling capabilities above the requirements of the load and appropriate heat-sinking of crucial components guarantee reliable operation even over prolonged periods. [Schematics](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Mains%20Relay/Mains%20Relay-Schem.pdf) and PCB layouts can be found [here](https://github.com/okuharaRR/RTEP5/tree/master/Hardware/Mains%20Relay).
 
-Finally, the whole sub-module is mounted in an earthed metal enclosure and thus meets all safety requirements for a commercial product.
+Finally, the whole sub-module is mounted in an earthed metal enclosure which provides physical isolation of the user and thus meets all safety requirements for a commercial product. Instead of including a fuse on the PCB, a standard fused cord will be used to power the kettle.
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1481.JPG" width="500" />
@@ -23,9 +23,7 @@ _Note: Due to the disruptions caused by Covid-19, the sub-module could not be te
 
 ## Temperature Sensor
 
-Each tea variety requires a different water temperature for infusion. To implement the temperature control, the [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) sensor has been chosen. It is a digital sensor in a waterproof package and hence requires no further interfacing circuitry to connect to the PI.
-
-More on the software to interface the sensor is given in the _Software_ section.
+Each tea variety requires a different water temperature for infusion. To implement the temperature control, the [DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf) sensor has been chosen. It is a digital sensor in a waterproof package and hence requires no further interfacing circuitry to connect to the PI. Furthermore, the available library support allowed for easy integration. More on the software to interface the sensor is given in the _Software_ section.
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/DS18B20.jpg" width="500" />
@@ -42,7 +40,7 @@ The correct amount of water or tea is dispensed via solenoid valves controlled f
 
 ## Stepper Motor Driver
 
-The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. This is presented in more detail in the _Mechanical Design_ section. The stepper motor driver chosen is the [DRV8825](http://www.ti.com/lit/ds/symlink/drv8825.pdf). It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a digital direction signal and step signal, which simplified the testing and software development. 
+The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. This is presented in more detail in the _Mechanical Design_ section. The stepper motor driver chosen is the [DRV8825](http://www.ti.com/lit/ds/symlink/drv8825.pdf). It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a digital direction signal and a PWM step signal, which simplified the testing and software development. Furthermore, the same chip and PCB design can be used to driver a more powerful stepper motor, and the chip offers internal overcurrent and temperature protection. 
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" /><img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1494.JPG" width="500" />
