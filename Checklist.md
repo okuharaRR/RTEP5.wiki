@@ -1,6 +1,10 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
+
+
 **2. Overall latency permitted between physical event and output (control output or display of data).**
+
+Almost all components are critical and require real-time operation. The only possibility for latency is the sleep function used to measure the tea brew time. Sleep was used because the expected duration would cause the timer function to overflow. Also, the tea brew time is in the order of minutes and a latency of even seconds does not affect the system.
 
 **3. What deadlines need to be met?**
 
