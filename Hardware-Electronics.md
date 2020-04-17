@@ -19,7 +19,12 @@ Finally, the whole sub-module is mounted in an earthed metal enclosure which pro
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1481.JPG" width="500" />
 </p>
 
-_Note: Due to the disruptions caused by Covid-19, the sub-module could not be tested running from mains power. However, appropriate low-voltage functional testing has been carried out with simulated outputs from the PI. The operation of the module has been verified and it is ready for integration with the kettle and RPI._
+_Note: Due to the disruptions caused by Covid-19, the sub-module could not be tested running from mains power. However, appropriate low-voltage functional testing has been carried out with simulated outputs from the PI. The operation of the module has been verified and it is ready for integration with the kettle and RPI, as shown below._
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/60177356/79563112-0f6cc580-80a4-11ea-9c12-6f7911d00184.jpg
+" width="700" />
+</p>
 
 ## Temperature Sensor
 
@@ -31,8 +36,11 @@ Each tea variety requires a different water temperature for infusion. To impleme
 
 ## Dispensing
 
-The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter. Each solenoid valve requires only a digital high or low control signal from the PI. [Schematics](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Valve%20Solenoid/SolenoidValve-Schematic.pdf) and PCB files can be found [here](https://github.com/okuharaRR/RTEP5/tree/master/Hardware/Valve%20Solenoid).
+The correct amount of water or tea is dispensed via solenoid valves controlled from the PI and the valve driver board shown below. The board is easy to interface from the PI and only requires an external DC source from a wall adapter. Each solenoid valve requires only a digital high or low control signal from the PI. [Schematics](https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Valve%20Solenoid/SolenoidValve-Schematic.pdf) and PCB files can be found [here](https://github.com/okuharaRR/RTEP5/tree/master/Hardware/Valve%20Solenoid). Its performance was verified with appropriate simulations and on the actual hardware.
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/60177356/79564186-0e3c9800-80a6-11ea-931c-2bf97d307880.jpg" width="500" />
+</p>
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1484.JPG" width="500" />
@@ -40,7 +48,7 @@ The correct amount of water or tea is dispensed via solenoid valves controlled f
 
 ## Stepper Motor Driver
 
-The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. This is presented in more detail in the _Mechanical Design_ section. The stepper motor driver chosen is the [DRV8825](http://www.ti.com/lit/ds/symlink/drv8825.pdf). It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a digital direction signal and a PWM step signal, which simplified the testing and software development. Furthermore, the same chip and PCB design can be used to driver a more powerful stepper motor, and the chip offers internal overcurrent and temperature protection. 
+The tea dispensing mechanism is achieved via a stepper motor which rotates a slotted disk under a tea container. This is presented in more detail in the [Mechanical Design](https://github.com/okuharaRR/RTEP5/wiki/Mechanical-Design) section. The stepper motor driver chosen is the [DRV8825](http://www.ti.com/lit/ds/symlink/drv8825.pdf). It was selected as it generates all the required voltages for the stepper motor and requires only two control signals - a digital direction signal and a PWM step signal, which simplified the testing and software development. Furthermore, the same chip and PCB design can be used to driver a more powerful stepper motor, and the chip offers internal over-current and temperature protection. 
 
 <p align="center">
 <img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1490.JPG" width="500" /><img src="https://github.com/okuharaRR/RTEP5/blob/master/Hardware/Images/IMG_1494.JPG" width="500" />
