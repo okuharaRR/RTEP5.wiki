@@ -21,6 +21,7 @@ This page details the impact that the Covid-19 outbreak has had on the project a
 - Mains voltage (PAT) testing of the kettle relay.
 - Fabrication of the RPI hat PCB.
 - System-debugging - valve flow rate calculations, kettle temperature control, dispenser.
+- Final demonstration.
 
 ## Software
 - Interfacing GUI with code.
