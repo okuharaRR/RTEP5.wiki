@@ -1,6 +1,6 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
-
+All critical parts of the team preparation are handled using timers and threads to insure real-time performance.
 
 **2. Overall latency permitted between physical event and output (control output or display of data).**
 
@@ -47,6 +47,8 @@ Using userspace for the project was done because the implementation of C++ would
 
 **11. Data flow from hardware to GUI to output with data formats, latency, processing and conversions.**
 
+The only sections which could introduce latency is the real-time display of the water temperature and the filling in the waiting screen. They are only for user feedback, however, and are not critical.
+
 **12. How many threads are needed and/or how can the load be distributed to allow a responsive application?**
 
 One thread is needed to dispense tea leaves to utilise the waiting time for water to be boiled in main thread.
@@ -65,7 +67,7 @@ Please refer to the README in the _Code_ section [here](https://github.com/okuha
 
 **16. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
-The development of the hardware was prioritised right after the overall project concept was finalised. While the first hardware module was being designed, the member responsible to software used this time to familiarise themselves with the RPI environment. After this, software and hardware were developed and tested in parallel until all sub-modules were designed, after which point the focus was shifted to integrating all functions to fit the application.
+The development of the hardware was prioritised right after the overall project concept was finalised. While the first hardware module was being designed, the member responsible for software used this time to familiarise themselves with the RPI environment. After this, software and hardware were developed and tested in parallel until all sub-modules were designed, after which point the focus was shifted to integrating all functions to fit the application, and to developing a GUI.
 
 **17. Which version control software is used? How are releases / milestones done and numbered?**
 
@@ -73,7 +75,7 @@ The version controlled software for the project is GitHub.
 
 **18. What is the release strategy / publication / publicity? How is that measured and deemed to be successful?**
 
-Updates on the project were made public since after the project kick-off. Weekly posts regarding the current state and future tasks were used to generate an awareness for the product, and a final release event was scheduled for early April, although this was cancelled due to the Covid-19 outbreak. When the project is completed successfully, videos showcasing the products capabilities will be made public on all social platform.
+Updates on the project were made public since after the project kick-off. Weekly posts regarding the current state and future tasks were used to generate an awareness for the product, and a final release event was scheduled for early April, although this was cancelled due to the Covid-19 outbreak. When the project is completed successfully, videos showcasing the product's capabilities will be made public on all social platform.
 
 The Facebook posts managed to reach a wide audience, however the disruption to the project hindered its presentation. Similarly, although the Twitter posts got some retweets, more work needs to be done in the future when the project is completed. 
 
@@ -83,12 +85,12 @@ Judging from the reactions to the posts and tweets, there is potential for the p
 
 **20. Measurement of success of the application in the context of the problem given and evaluation of it.**
 
-The product solves a problem in that it caters to a rather unrepresented demographic - the tea drinker and it automates the most crucial parts of the process. Although our market research indicates that the majority of the UK population drinks tea regularly, there is no commercial product which offers such a level of automation and guaranteed consistency in tea preparation in a public setting.
+The product solves a problem in that it caters to a rather unrepresented demographic - the tea drinker, and it automates the most crucial parts of the process. Although our market research indicates that the majority of the UK population drinks tea regularly, there is no commercial product which offers such a level of automation and guaranteed consistency in tea preparation in a public setting.
 
 Furthermore, the product can be used to further popularise tea drinking in various environments and to illustrate the health benefits of tea drinking, without having spend to much time on preparation.
 
 **21. Originality of the project, impact, usefulness and able to demonstrate realtime performance.**
 
-The project is original as no other project offers such level of automation.
+The project is original as no other product offers such level of automation of the tea process.
 
-Furthermore, the project offers a good possibility to showcase a real-time programming approach as all steps - water heating, leaf and water dispensing, and infusion, require real-time performance which guarantees the accuracy of the process.
+Furthermore, the project offers a good opportunity to showcase a real-time programming approach as all steps - water heating, leaf and water dispensing, and infusion, require real-time performance which guarantees the accuracy of the process.
