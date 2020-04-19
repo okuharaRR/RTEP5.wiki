@@ -1,6 +1,6 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
-All critical parts of the team preparation are handled using timers and threads to insure real-time performance.
+All critical parts of the tea preparation are handled using timers and threads to insure real-time performance.
 
 **2. Overall latency permitted between physical event and output (control output or display of data).**
 
