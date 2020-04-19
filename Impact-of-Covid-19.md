@@ -13,7 +13,7 @@ This page details the impact that the Covid-19 outbreak has had on the project a
 - GUI concept was completed.
 - UML diagrams were completed.
 
-# Tasks which could not be completed
+# Tasks which could not be completed / Future work
 
 # Hardware
 - Assembly of the product enclosure.
